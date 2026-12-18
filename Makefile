@@ -8,4 +8,4 @@ edit:
 	vim src/pages/index.mdx
 
 see: 
-	firefox localhost:8080
+	firefox localhost:9090
